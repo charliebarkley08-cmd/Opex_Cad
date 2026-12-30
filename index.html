@@ -158,7 +158,35 @@ footer {
 
 <footer id="about">
   © 2026 OPEX CAD. Built for roleplay communities.
-</footer>
+</footer> 
+  
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "PASTE_YOUR_PROJECT_URL_HERE";
+const SUPABASE_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+async function loginWithDiscord() {
+  const { error } = await supabaseClient.auth.signInWithOAuth({
+    provider: "discord",
+    options: {
+      redirectTo: window.location.origin + window.location.pathname
+    }
+  });
+
+  if (error) {
+    alert("Discord login failed: " + error.message);
+  }https://xakixqdoadeyicavolfe.supabase.co/rest/v1/
+}sb_publishable_p5wQxm6x2YNpvUV0-ybyNg_GIp8SWQk
+</script>
+</body>
+</html>
+
 </body>
 </html>
 
