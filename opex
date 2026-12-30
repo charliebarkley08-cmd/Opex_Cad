@@ -1,0 +1,162 @@
+index.html 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPEX CAD | Community Roleplay</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080f1d;
+  color: #f5f7ff;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #1c2b43;
+}
+.logo { font-size: 25px; font-weight: 800; }
+.logo span { color: #3195ff; }
+nav a {
+  color: #aab8ce;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+.hero {
+  text-align: center;
+  padding: 100px 20px 85px;
+  background: radial-gradient(ellipse at top, #142e51, #080f1d 65%);
+}
+.tag {
+  color: #65b3ff;
+  background: #142b49;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+h1 { font-size: clamp(42px, 8vw, 68px); margin: 30px 0 15px; }
+h1 span { color: #3195ff; }
+.hero p {
+  color: #aab8ce;
+  max-width: 570px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+.actions { margin-top: 32px; }
+button {
+  background: #2588f5;
+  color: white;
+  border: 0;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+}
+button:hover { background: #1471d7; }
+.secondary {
+  background: transparent;
+  border: 1px solid #344760;
+  margin-left: 8px;
+}
+.features {
+  padding: 55px 7%;
+  max-width: 1100px;
+  margin: auto;
+}
+.features h2 { text-align: center; font-size: 30px; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 35px;
+}
+.card {
+  background: #101d30;
+  border: 1px solid #233752;
+  padding: 25px;
+  border-radius: 12px;
+}
+.card h3 { color: #65b3ff; }
+.card p { color: #aab8ce; line-height: 1.6; font-size: 14px; }
+footer {
+  text-align: center;
+  color: #71839e;
+  border-top: 1px solid #1c2b43;
+  padding: 25px;
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  nav { display: none; }
+  .hero { padding-top: 75px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">OPEX <span>CAD</span></div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <span class="tag">ROLEPLAY COMMUNITY MANAGEMENT</span>
+  <h1>One platform.<br><span>Every department.</span></h1>
+  <p>
+    A modern Computer Aided Dispatch platform built for ER:LC
+    roleplay communities. Manage your departments, units,
+    incidents and records in one place.
+  </p>
+  <div class="actions">
+    <button onclick="alert('Discord login will be connected next!')">
+      Login with Discord
+    </button>
+    <button class="secondary" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+      Explore features
+    </button>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <h2>Everything in one place</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🚔 Live Dispatch</h3>
+      <p>Manage calls, incidents and responding units across departments.</p>
+    </div>
+    <div class="card">
+      <h3>👥 Departments</h3>
+      <p>Create and manage your own police, fire, EMS and other departments.</p>
+    </div>
+    <div class="card">
+      <h3>📋 Civilian Records</h3>
+      <p>Organise civilian profiles, vehicle records and licences.</p>
+    </div>
+    <div class="card">
+      <h3>⚖️ Judicial System</h3>
+      <p>Manage warrants, court cases, judges and evidence.</p>
+    </div>
+    <div class="card">
+      <h3>📨 Applications</h3>
+      <p>Allow players to apply to departments and track their progress.</p>
+    </div>
+    <div class="card">
+      <h3>🛡️ Staff Management</h3>
+      <p>Manage permissions, staff roles, warnings and activity.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="about">
+  © 2026 OPEX CAD. Built for roleplay communities.
+</footer>
+</body>
+</html>
+
